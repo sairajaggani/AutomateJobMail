@@ -1,0 +1,63 @@
+
+# Automate Project
+
+## About
+
+This project automates personalized email generation from job descriptions. Paste a job description and submit to generate and send customized emails automatically. Edit job descriptions or add email addresses as needed. Features include an intuitive UI and built-in safety checks.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.8+
+- Google Gemini API key (free)
+- Google App Password
+- Packages: `google-generativeai`, `python-dotenv`
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+    ```bash
+    pip install google-generativeai python-dotenv
+    ```
+
+### Running the Project
+
+```bash
+python maingui.py
+```
+
+## Configuration
+
+Update these files before running:
+
+- **`.env`** - Add API keys, mail credentials, and resume paths (use `.env.example` as template)
+- **`process_message.py`** - Review comments for implementation details
+- **`Resumes`** folder - Add your resume files and update paths in `.env`
+- Customize job title keywords
+- Modify candidate summary prompt
+- Set default email subject
+- Update email mapping as needed
+- Replace signature and contact details
+- Adjust email body template
+
+## Gmail App Password Setup
+
+1. Go to https://myaccount.google.com/ and sign in
+2. Click **Security** in the sidebar
+3. Enable **2-Step Verification** under "Signing in to Google"
+4. Return to Security and click **App passwords**
+5. Select Mail and your device
+6. Click **Generate** and copy the 16-character password
+7. Add it to your `.env` file
+
+## Google Gemini API Key Setup
+
+1. Visit https://aistudio.google.com/
+2. Sign in with your Google account
+3. Click **API Keys** in the sidebar
+4. Click **Create API Key**
+5. Select or create a Google Cloud project
+6. Copy the key and add it to `.env` as `GOOGLE_API_KEY`
+
